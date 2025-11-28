@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>User Profile</h3>
+<p><strong>Name:</strong> {{ user['name'] }}</p>
+<p><strong>Email:</strong> {{ user['email'] }}</p>
+<p><strong>Role:</strong> {{ user['role'] }}</p>
+<a href="{{ url_for('update') }}">Update Profile</a>
+{% endblock %}
